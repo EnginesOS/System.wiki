@@ -6,7 +6,7 @@
  <br>
  <b>Private</b>
   This will setup up a DNS zone hosted on the engines server for the default domain with records published using the engines server LAN IP address.<br>
-  To access the engines system you will need to set your workstations DNS server to the engines server. 
+  To access the engines published on the system you will need to set your workstation's DNS server settings to point to the engines server. 
   <br>
   <br>
  <b>Public - hosted Externally</b>
