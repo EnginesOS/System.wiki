@@ -1,7 +1,4 @@
-Today is the first anniversary of our first commit of the Engines System to Github. We celebrating the occasion with a release of a preview version.
 
-
-### Abstract
 Engines is a managed system of containerised applications and services utilizing Docker, the system is managed through a fully featured Rails based web front end. Application container images are built locally from public and or private blueprints, the containers are ephemeral and are linked to services as specified in the engines blueprint. The aim of Engines is to provide non technical end users the ability to launch a machine (VM or BM) and install a collection of business and/or personal servers on it with the same ease that a tablet user adds applications, but with a finer grain of control on data access and sharing.
 
 ### Engine OS provides
