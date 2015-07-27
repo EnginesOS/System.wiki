@@ -34,6 +34,7 @@ Note the final . after the domain name as in engines.testing.mycompany.com<b>.</
  <b>Public - Self Hosted</b>
   Not recommended for anything other that testing purposes, when set engines creates and publishes the above DNS entries as an authoritive server on the public ip address of the engines server
   <p>
+<b>Post installation</b> 
   You can change these latter and add additional domains through the management application and mix types.
   <br>
   <br>
