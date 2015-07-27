@@ -26,7 +26,7 @@
   </pre> 
   
  <br> 
-Note the final . after the domain name as in engines.testing.mycompany.com<b>.</b> must be there
+Note the final . after the domain name as in engines.testing.mycompany.com<b><+>.</b> must be there
  <br>
  Web access to engines and services (where applicable) is then through hostname.some.domain.name  in the example above mgmt.engines.testing.mycompany.com
  <br>
