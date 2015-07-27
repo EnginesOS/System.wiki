@@ -1,4 +1,6 @@
 ##Install at AWS
 The image is day365alpha - ami-0d602137<br>
-Please open ports 10443 443 and 80
+The minimum machine is t2.small<br>
+Accept the storage as is in the AMI<br>
+When configuring security groups please open ports 10443 443 and 80<br>
 see DNS and Network configuration guidelines in [ Installation Howto](https://github.com/EnginesOS/System/wiki)
