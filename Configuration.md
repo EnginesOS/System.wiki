@@ -35,7 +35,7 @@ Note the final . after the domain name as in engines.testing.mycompany.com<b>.</
   Not recommended for anything other that testing purposes, when set engines creates and publishes the above DNS entries as an authoritive server on the public ip address of the engines server
   <p>
 <b>Post installation</b> 
-  You can change these latter and add additional domains through the management application and mix types.
+  You can change the default domain and its type latter as well as add additional domains through the management application and mix types.
   <br>
   <br>
   <strong>Comming soon</strong><br>
@@ -44,7 +44,7 @@ Note the final . after the domain name as in engines.testing.mycompany.com<b>.</
   Zeroconf domains<br>
 ### Networking and port forwards
 
-If you are installing Engines remotely you will need atleast port 10443 publicly acessible to access the management interface<br>
+If you are installing Engines remotely you will need atleast port 10443 publicly accessible to access the management interface<br>
 
  <b>RequiredPorts</b>
  <li>Management Interface 10443/TCP
