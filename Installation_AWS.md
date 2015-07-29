@@ -1,5 +1,5 @@
 ##Install at AWS
-The image is day365alpha - ami-0d602137<br>
+The image is day365alpha - ami-0d602137 in the ap-southeast-2 availability zone (Aisa Pacific Sydney)<br>
 The minimum machine is t2.small<br>
 Accept the storage as it is configured in the AMI<br>
 When configuring security groups please open ports 10443 443 and 80<br>
