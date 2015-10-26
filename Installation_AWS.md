@@ -1,4 +1,5 @@
 ##Install at AWS
+**The alpha image is deprecated a new beta-rc image will be posted shortly**
 The image is day365alpha - ami-0d602137 in the ap-southeast-2 availability zone (Asia Pacific Sydney)<br>
 The minimum machine is t2.small<br>
 Accept the storage as it is configured in the AMI<br>
